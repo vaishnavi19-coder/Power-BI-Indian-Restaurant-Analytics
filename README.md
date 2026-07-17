@@ -39,7 +39,8 @@ Restaurant businesses generate large volumes of customer and operational data, m
 - Dashboard Screenshots
 
 ## 📸 Dashboard Preview
-*(Add your dashboard screenshot here)*
+
+![Dashboard](dashboard.png)
 
 ## 📈 Key Skills
 - Data Analysis
