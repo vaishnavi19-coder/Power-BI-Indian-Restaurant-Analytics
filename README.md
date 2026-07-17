@@ -38,6 +38,10 @@ Restaurant businesses generate large volumes of customer and operational data, m
 - Dataset (.csv/.xlsx)
 - Dashboard Screenshots
 
+  ## 📸 Dashboard Preview
+
+![Dashboard](dashboard.png)
+
 ## 📈 Key Skills
 - Data Analysis
 - Data Visualization
